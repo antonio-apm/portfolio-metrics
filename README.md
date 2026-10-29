@@ -4,10 +4,8 @@
 - More details on methodology on the website.
 ## Monte Carlo study of tail risk
 - Estimate the expected shortfall (ES) and value-at-risk (VaR) of your stock portfolio.
-- [image]
 ### Stress test portfolio under increased concentration risk
 - Apply stress to the dependence of your holdings to forecast risk under market crash scenarios.
-- [image]
 ## Analyze in-sample risk and return across assets
 - Compare risk and return metrics across different assets and from the combined portfolio
   - Mean return, volatility, skewness, kurtosis, Sharpe ratio, Sortino ratio
