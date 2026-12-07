@@ -10,7 +10,11 @@ https://portfoliometrics-dashboard.streamlit.app
 - Compare risk and return metrics across different assets and from the combined portfolio
   - Mean return, volatility, skewness, kurtosis, Sharpe ratio, Sortino ratio
 - Visualize risk-return tradeoff and diversification benefits with plot of empirical tail risk vs. mean return.
-![Figure 2](figures/fig2.png)
+<p align="center">
+  <img src="figures/fig2.png" width="50%">
+  <br>
+  <em>
+</p>
 - Understand portfolio concentration with correlation matrix and look at performance drivers with cumulative price plots
 ## Methodology
 ![Figure 3](figures/fig3.png)
