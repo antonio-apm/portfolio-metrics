@@ -1,8 +1,5 @@
 # Copula Modeling of Portfolio Tail Risk
-## Portfolio Risk Management Dashboard 
-### Website: https://portfoliometrics-dashboard.streamlit.app
-- Individual security returns are modelled using stationary probability distributions and dependence is modelled through an elliptical copula. 
-- More details on methodology on the website and at the bottom of this README.
+### Portfolio Risk Management Dashboard 
 ## Monte Carlo study of tail risk
 - Estimate the expected shortfall (ES) and value-at-risk (VaR) of your stock portfolio.
 ### Stress test portfolio under increased concentration risk
@@ -16,3 +13,4 @@
 - Understand portfolio concentration with correlation matrix and look at performance drivers with cumulative price plots
 ## Methodology
 ![Figure 3](figures/fig3.png)
+### Website: https://portfoliometrics-dashboard.streamlit.app
