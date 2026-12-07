@@ -17,4 +17,8 @@ https://portfoliometrics-dashboard.streamlit.app
 </p>
 - Understand portfolio concentration with correlation matrix and look at performance drivers with cumulative price plots
 ## Methodology
-![Figure 3](figures/fig3.png)
+<p align="center">
+  <img src="figures/fig3.png" width="80%">
+  <br>
+  <em>
+</p>
